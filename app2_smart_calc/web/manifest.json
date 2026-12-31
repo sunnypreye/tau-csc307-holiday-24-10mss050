@@ -1,0 +1,35 @@
+{
+    "name": "SmartCalc — Unit & CGPA Calculator",
+    "short_name": "SmartCalc",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F5F0E5",
+    "theme_color": "#07382C",
+    "description": "Temperature, length and weight unit conversion plus a Quick CGPA Calculator on the Nigerian five-point scale — TAU-CSC 307.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
