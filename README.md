@@ -180,11 +180,12 @@ desktop viewports.
 
 ## Git history
 
-The repository has its own local Git history with incremental commits: an
+The repository has its own Git history with incremental commits: an
 initial workspace commit, then for each app a scaffold commit, implementation
 commits, a test commit and a documentation commit, followed by the root README
-and screenshots. No remote is configured and nothing has been pushed to
-GitHub.
+and screenshots. All 13 original commits are preserved unchanged, and the
+repository is published publicly at
+[`sunnypreye/tau-csc307-holiday-24-10mss050`](https://github.com/sunnypreye/tau-csc307-holiday-24-10mss050).
 
 ## Independence and academic integrity
 
